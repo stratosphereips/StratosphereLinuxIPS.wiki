@@ -14,6 +14,7 @@
     * Extract the IoCs
 * Analyze each of the datasets and find out all the information about it in the pcap. For most of them we don’t have an idea of what is
 * Enhance the webpage generated automatically for each dataset with more data.
+* Automate the creation of the vis.js graphics
 
 # Testing
 * Download slips and run it on your computer to see what is begin detected. Report the results and if you were normal.
@@ -23,6 +24,13 @@
 * Get in contact with more NGOs in your community and offer them our help.
 * Help the NGOs install what they need to have their traffic working.
 * Help latter to analyze their traffic and make detections.
+
+# Snort
+* Test the [libslips](https://github.com/stratosphereips/StratosphereLibSlips) to see how it works
+* Implement the API that is now in libslips in slips (python)
+
+# Suricata
+* Design how to make it work for suricata (uses threads)
 
 # Fast Research
 *  To do small research on some topics that you like.
