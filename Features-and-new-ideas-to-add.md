@@ -9,9 +9,9 @@
 # Datasets
 1. Make a better documentation for the dataset CTU-13 (This is a great dataset but we don’t know a lot of things about it)
 * Organize all the datasets we have in a spreadsheet for the community
- * More info about each of them
- * More formats of analysis
- * Extract the IoCs
+    * More info about each of them
+    * More formats of analysis
+    * Extract the IoCs
 * Analyze each of the datasets and find out all the information about it in the pcap. For most of them we don’t have an idea of what is
 * Enhance the webpage generated automatically for each dataset with more data.
 
