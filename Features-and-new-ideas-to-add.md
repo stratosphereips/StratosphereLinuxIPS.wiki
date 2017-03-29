@@ -1,8 +1,9 @@
 # Software Development
 
-* Create a DB on disk to store the data and remember it.
+* Create a DB on disk to store the data and remember it. (Maria is on this)
 * Create a web interface for showing the results to the NGOs.
-* Generate reports of detections (now only an alert file on disk)
+* Generate reports of detections per IP (now only there is an alert file on disk and on console)
+* Send alerts by email
 * Try it in your networks and give us feedback! Is it working? Do you have false positives?
 
 # Datasets
@@ -13,6 +14,9 @@
 * Extract the IoCs
 * Analyze each of the datasets and find out all the information about it in the pcap. For most of them we don’t have an idea of what is
 * Enhance the webpage generated automatically for each dataset with more data.
+
+# Testing
+* Download slips and run it on your computer to see what is begin detected. Report the results and if you were normal.
 
 # NGOs
 * Help us get more NGOs	protected
