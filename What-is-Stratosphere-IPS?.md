@@ -1,1 +1,0 @@
-Stratosphere IPS is a behavioral-based, free-software Intrusion Prevention System (and therefore also an Intrusion Detection System) that uses machine learning to better detect attacks and malware in the network traffic.
